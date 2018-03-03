@@ -30,7 +30,7 @@ The number of citizens that may demand for a cantonal or communal referendum dep
 Popular Initiative: 100,000 citizens (roughly 2.5% of the electorate) may demand for a change of the constitution by signing a form. The federal parliament is obliged to discuss the initiative, it may decide to recommend or to reject the initiative or it may propose an alternative. Whatever they choose to do, all citizens will finally decide in a referendum whether to accept the initiative, the alternate proposal or stay without change.
 
 Learn more about Switzerland's Political System of Direct Democracy:
-[Switzerland's Political system](http://direct-democracy.geschichte-schweiz.ch/switzerlands-political-systems.html)
-[Referendums](http://direct-democracy.geschichte-schweiz.ch/switzerlands-system-referendums.html)
-[Political rights](http://www.admin.ch/ch/e/pore/index.html) in Switzerland (www.admin.ch, Swiss government)
-[Multilinguism: Switzerland's Population and Languages](http://history-switzerland.geschichte-schweiz.ch/switzerlands-population-languages.html)
+* [Switzerland's Political system](http://direct-democracy.geschichte-schweiz.ch/switzerlands-political-systems.html)
+* [Referendums](http://direct-democracy.geschichte-schweiz.ch/switzerlands-system-referendums.html)
+* [Political rights](http://www.admin.ch/ch/e/pore/index.html) in Switzerland (www.admin.ch, Swiss government)
+* [Multilinguism: Switzerland's Population and Languages](http://history-switzerland.geschichte-schweiz.ch/switzerlands-population-languages.html)
