@@ -1,14 +1,15 @@
-Definition of Direct Democracy
+### Definition of Direct Democracy
+
 Direct Democracy can be defined as a form or system of democracy giving citizens an extraodinary amount of participation in the legislation process and granting them a maximum of political self-determination.
 
 https://en.wikipedia.org/wiki/Direct_democracy
 
-Origins of Switzerland's Direct Democracy
+### Origins of Switzerland's Direct Democracy
 In Switzerland, Direct Democracy has a long tradition: The origins of Direct Democracy can be traced back to the late the middle ages: archaic forms (assemblies of the electorate discussing and deciding major political issues) have been practised in part of the country since the founding of the Old Swiss Confederacy in 1291.
 
 The origins of Switzerland's modern system of Direct Democracy with formalized opinion polls and frequent referendums lie in the experimental phase of democracy in the 19th century when Switzerland was surrounded by monarchies on the European continent that showed little to none enthusiasm for democracy. 
 
-Basic Facts & Features of Switzerland's Direct Democracy
+### Basic Facts & Features of Switzerland's Direct Democracy
 The Swiss constitution defines in some detail all areas subject to federal legislation. Anything not explicitly mentioned is left to the legislation of the cantons (federal states).
 Therefore it is necessary to update the constitution from time to time to take account of changes in society and technology that demand for standardized solutions throughout the country.
 The Swiss constitution may be changed only if an overall majority of the electorate agrees in a referendum and if the electorate of a majority of the cantons agrees, too. The latter is sometimes just a little more difficult because it means that the rather conservative electorate of smaller rural cantons must be convinced as well.
@@ -34,3 +35,5 @@ Learn more about Switzerland's Political System of Direct Democracy:
 * [Referendums](http://direct-democracy.geschichte-schweiz.ch/switzerlands-system-referendums.html)
 * [Political rights](http://www.admin.ch/ch/e/pore/index.html) in Switzerland (www.admin.ch, Swiss government)
 * [Multilinguism: Switzerland's Population and Languages](http://history-switzerland.geschichte-schweiz.ch/switzerlands-population-languages.html)
+
+Shamelessly copied from http://direct-democracy.geschichte-schweiz.ch/
